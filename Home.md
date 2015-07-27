@@ -2,8 +2,8 @@ Welcome to Aufenthaltsraum's wiki!
 
 # Some Important Pages in This Wiki
 
-* [[Our Accounts|Our Accounts]]
-* [[Self-Hosted Services|Self-Hosted Services]]
+* [[Our Accounts|Internet Presence/Our Accounts]]
+* [[Self-Hosted Services|Internet Presence/Self-Hosted Services]]
 
 # Mirrors of This Wiki
 
