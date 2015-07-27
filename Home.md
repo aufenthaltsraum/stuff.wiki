@@ -1,5 +1,10 @@
 Welcome to Aufenthaltsraum's wiki!
 
+# Quick Links to Some Important Pages
+
+* [[Our Accounts|Our Accounts]]
+* [[Self-Hosted Services|Self-Hosted Services]]
+
 # Mirrors of This Wiki
 
 Three mirrors are available:
