@@ -10,8 +10,8 @@ Welcome to Aufenthaltsraum's wiki!
 Three mirrors are available:
 
 * [GitHub](https://github.com/aufenthaltsraum/stuff/wiki)
-* [GitLab](https://gitlab.com/aufenthaltsraum/stuff/wikis/Home)
-* [aufenthaltsraum.cf](http://wiki.aufenthaltsraum.cf) / [aufenthaltsraum.tk](http://wiki.aufenthaltsraum.tk)
+* [GitLab](https://gitlab.com/aufenthaltsraum/stuff/wikis/Home) (doesn't seem to support wiki links)
+* [aufenthaltsraum.cf](http://wiki.aufenthaltsraum.cf) / [aufenthaltsraum.tk](http://wiki.aufenthaltsraum.tk) (has [MathJax](http://www.mathjax.org/) support!)
 
 These mirrors are synced manually. (Hopefully there will be no serious merge conflicts.)
 
