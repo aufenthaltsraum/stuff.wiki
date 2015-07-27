@@ -2,6 +2,7 @@ Welcome to Aufenthaltsraum's wiki!
 
 # Some Important Pages in This Wiki
 
+* [[Names for Pizza Delivery|Names for Pizza Delivery]]
 * [[Our Accounts|Our Accounts]]
 * [[Self-Hosted Services|Self-Hosted Services]]
 
