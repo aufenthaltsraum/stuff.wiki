@@ -1,6 +1,6 @@
 Welcome to Aufenthaltsraum's wiki!
 
-# Quick Links to Some Important Pages
+# Some Important Pages
 
 * [[Our Accounts|Our Accounts]]
 * [[Self-Hosted Services|Self-Hosted Services]]
