@@ -1,4 +1,4 @@
-Here are some accounts for some services which we use. Unless noted, the password is "the usual password". (Ask someone if you don't know what it means.)
+Here are some accounts for some services which we use. Unless noted, the password is "the usual password". (Ask someone if you don't know what it means.) (Remark: If you don’t know it you are probably not supposed to.)
 
 **Please DO NOT expose any personal information while using one of these accounts. Also, as always, DO NOT MESS UP ANYTHING while using one these accounts, e.g. DO NOT TAKE ANY ILLEGAL ACTIONS.**
 
@@ -16,6 +16,12 @@ In particular, our email address is [aufenthaltsraumspizza@gmail.com](mailto:auf
 **Email**: aufenthaltsraumspizza@gmail.com
 
 Don't ask who came up with the idea of posting stuff on Instagram.
+
+# [Tumblr](https://www.tumblr.com)
+
+**Link**: http://aufenthaltsraumspizza.tumblr.com
+
+Only for the best of the best.
 
 # [Wordpress](https://wordpress.com/) / [Gravatar](http://gravatar.com/)
 
