@@ -9,6 +9,12 @@ Here are some accounts for some services which we use. Unless noted, the passwor
 
 In particular, our email address is [aufenthaltsraumspizza@gmail.com](mailto:aufenthaltsraumspizza@gmail.com).
 
+# [Twitter](https://twitter.com/)
+
+**User Name**: [ufenthaltsraum](https://twitter.com/ufenthaltsraum)
+
+**Email**: aufenthaltsraumspizza@gmail.com
+
 # [Instagram](http://instagram.com/)
 
 **User Name**: [aufenthaltsraum](https://instagram.com/aufenthaltsraum/)
