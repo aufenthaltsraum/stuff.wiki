@@ -32,13 +32,13 @@ If the console becomes unresponsive at some point, please be gentle to it:
 1. If you are in a game, press `Select` + `Start`.
 2. Wait for a few minutes.
 3. If the problem persists unplug the power cable.
-4. If you power off the console by unplugging the power cable, plug it in again and shut down the console decently after it boots up. (This will give the console the chance to do a file system check during the boot.)
+4. If you power off the console by unplugging the power cable, plug it in again and shut down the console properly after it boots up. (This will give the console the chance to do a file system check during the boot.)
 
 # Emulator and ROM Management
 
 RetroPie actually supports a lot more emulators than just NES and SNES. However, before using a new emulator one has to make sure that our old Raspberry Pi has enough performance to run it decently and we have a suitable controller for that emulator. Feel free to dig the [list of emulators RetroPie supports][emulator-list] and find some new ones which fit to our setting...
 
-The ROMs are located in `/home/pi/RetroPie/roms`, sorted by emulators. You can manage them by accessing the SD card directly or use a convenient RetroPie feature to add new roms from a USB stick (as [described][how-to-usb] in the RetroPie documentation):
+The ROMs are located in `/home/pi/RetroPie/roms`, sorted by emulators. You can manage them by accessing the SD card directly or use a convenient RetroPie feature to add new ROMs from a USB stick (as [described][how-to-usb] in the RetroPie documentation):
 
 1. Make sure that the stick is formatted to FAT32 or NTFS.
 2. Create a directory called `retropie` on the stick.
