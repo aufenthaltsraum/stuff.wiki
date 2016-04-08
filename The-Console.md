@@ -13,7 +13,7 @@ Sometimes just a red LED on the board turns on the console doesn't boot. In that
 
 Navigating and starting games should be self-explanatory as there are some hints on the screen.
 
-Please don't mess up with the RetroPie configuration, just play some games or enjoy some demos...
+Please don't mess around with the RetroPie configuration, just play some games or enjoy some demos...
 
 # Exiting a Game
 
@@ -31,7 +31,7 @@ If the console becomes unresponsive at some point, please be gentle to it:
 
 1. If you are in a game, press `Select` + `Start`.
 2. Wait for a few minutes.
-3. If the problem persists unplug the power cable.
+3. If the problem persists, unplug the power cable.
 4. If you power off the console by unplugging the power cable, plug it in again and shut down the console properly after it boots up. (This will give the console the chance to do a file system check during the boot.)
 
 # Emulator and ROM Management
