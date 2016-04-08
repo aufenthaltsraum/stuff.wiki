@@ -7,7 +7,7 @@ We have a [Raspberry Pi][raspberry-pi] with [RetroPie][retropie] on it, i.e. a s
 3. Plug in the micro USB cable.
 4. Wait until [EmulationStation][emulationstation] starts. (Be patient!)
 
-Sometimes just a red LED on the board turns on the console doesn't boot. In that case, it usually helps to unplug the power cable, wait for >10 seconds and plug it in again (and repeat if necessary).
+Sometimes just a red LED on the board turns on and the console doesn't boot. In that case, it usually helps to unplug the power cable, wait for >10 seconds and plug it in again (and repeat if necessary).
 
 # Using the Interface
 
