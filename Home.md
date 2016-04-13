@@ -1,5 +1,7 @@
 Welcome to Aufenthaltsraum's wiki!
 
+**IMPORTANT NEWS: Our domain ``aufenthaltsraum.cf`` has mysteriously vanished on 2016-04-12. We're trying to take it back...**
+
 # Some Important Pages in This Wiki
 
 * [[Names for Pizza Delivery|Names for Pizza Delivery]]
