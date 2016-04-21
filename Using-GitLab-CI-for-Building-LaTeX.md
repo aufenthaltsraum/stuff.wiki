@@ -12,10 +12,10 @@ Our [CI server](http://ci.aufenthaltsraum.cf/) may be deprecated in the future i
 compile_pdf:
   image: tianon/latex
   script:
-    - latexmk -pdf test.tex
+    - latexmk -pdf my_file.tex
   artifacts:
     paths:
-      - test.pdf
+      - my_file.pdf
 ```
 where you should replace ``my_file`` with the name of your main TeX file (and add a directory path if needed).
 
