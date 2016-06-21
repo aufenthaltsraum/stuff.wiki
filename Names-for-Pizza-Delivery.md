@@ -24,3 +24,4 @@ This list is probably not complete, but here are some names that have already be
 * [John Nash](https://en.wikipedia.org/wiki/John_Forbes_Nash,_Jr.)
 * [Antoni Zygmund](https://en.wikipedia.org/wiki/Antoni_Zygmund)
 * [Hans Freudenthal](https://en.wikipedia.org/wiki/Hans_Freudenthal)
+* [Felix Klein](https://en.wikipedia.org/wiki/Felix_Klein)
