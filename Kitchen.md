@@ -1,6 +1,6 @@
 We have
 
-* Fridge
+* Refrigerator (and [[rules for it|Refrigerator Rules]])
 * Kettle
 * Coffee Machine
 * Two Ovens (one with microwave functionality, another one with better heating)
