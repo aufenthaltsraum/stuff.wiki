@@ -1,4 +1,4 @@
-This is a test page for checking if math rendering works.
+This is a test page for checking if math rendering works. (It appears to be only working on GitLab.)
 
 ---
 
