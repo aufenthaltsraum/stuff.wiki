@@ -12,6 +12,10 @@ Here are some accounts for some services which we use. Unless noted, the passwor
 In particular, our email address is [aufenthaltsraumspizza@gmail.com](mailto:aufenthaltsraumspizza@gmail.com).
 
 # [Web.de](https://web.de/)
+**Name**: Aufenthaltsraum
+
+**Surname**: Aufenthaltsraum
+
 **User Name**: aufenthaltsraumspizza@web.de
 
 **Date of Birth**: 1.1.1970
