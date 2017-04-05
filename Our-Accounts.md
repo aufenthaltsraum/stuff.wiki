@@ -34,6 +34,8 @@ Don't ask who came up with the idea of posting stuff on Instagram.
 
 **Link**: http://aufenthaltsraumspizza.tumblr.com
 
+**E-Mail**: aufenthaltsraumspizza@gmail.com
+
 Only for the best of the best of the best (with honours).
 
 # [Wordpress](https://wordpress.com/) / [Gravatar](http://gravatar.com/)
