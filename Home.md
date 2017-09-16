@@ -1,7 +1,5 @@
 Welcome to Aufenthaltsraum's wiki!
 
-**IMPORTANT NEWS: As of 2017-08-22, the domains `aufenthaltsraum.cf`, `aufenthaltsraum.tk` and `aufenthaltsraum.ml` do not work. We're trying to take them back. Please use the domains `aufenthaltsraumspizza.cf` and `aufenthaltsraumspizza.tk` for now.**
-
 # Some Important Pages in This Wiki
 
 * [[Names for Pizza Delivery|Names for Pizza Delivery]]
