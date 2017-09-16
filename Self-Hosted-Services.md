@@ -12,6 +12,10 @@ We use [Integrity](http://integrity.github.io/) to automatically compile stuff, 
 
 This wiki is mirrored on our server.
 
+# [BB4GG](http://bb4gg.aufenthaltsraum.cf)
+
+Blackboard for gaming groups.
+
 # Ideas for the Future
 
 * VPN
